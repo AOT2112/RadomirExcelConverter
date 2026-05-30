@@ -1,0 +1,58 @@
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.exe.config
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.exe
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.pdb
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\EPPlus.dll
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\EPPlus.Interfaces.dll
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\EPPlus.System.Drawing.dll
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\EPPlus.xml
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\bin\Release\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.AssemblyReference.cache
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.SuggestedBindingRedirects.cache
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.Properties.Resources.resources
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.GenerateResource.cache
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.CoreCompileInputs.cache
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.CopyComplete
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.exe
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.pdb
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.MainForm.resources
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.ResultForm.resources
+C:\Users\Alex_user\Documents\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.AdditionalParameters.resources
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.exe.config
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.exe
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.pdb
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.dll
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.Interfaces.dll
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.System.Drawing.dll
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.xml
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.AssemblyReference.cache
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.AdditionalParameters.resources
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.MainForm.resources
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.Properties.Resources.resources
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.ResultForm.resources
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.GenerateResource.cache
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.CoreCompileInputs.cache
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.CopyComplete
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.exe
+C:\Users\Алексей\Documents\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.pdb
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.exe.config
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.exe
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\ExcelConverter.pdb
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.dll
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.Interfaces.dll
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.System.Drawing.dll
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\EPPlus.xml
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\bin\Release\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.AssemblyReference.cache
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.AdditionalParameters.resources
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.MainForm.resources
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.Properties.Resources.resources
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.ResultForm.resources
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.GenerateResource.cache
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.csproj.CoreCompileInputs.cache
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelCon.B353A760.Up2Date
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.exe
+C:\Users\Алексей\Documents\Для трудоустройства\radomir-excelconverter\ExcelConverter\ExcelConverter\obj\Release\ExcelConverter.pdb
